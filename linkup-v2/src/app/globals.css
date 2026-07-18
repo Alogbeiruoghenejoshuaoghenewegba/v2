@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+.font-display {
+  font-family: "Manrope", sans-serif;
+}
+.font-ui {
+  font-family: "DM Sans", sans-serif;
+}
